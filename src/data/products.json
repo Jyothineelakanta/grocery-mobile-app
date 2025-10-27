@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Fresh Apples",
+    "price": 2.99,
+    "imageUrl": "https://via.placeholder.com/150/FF0000/FFFFFF?Text=Apples",
+    "description": "Crisp and juicy apples, perfect for snacking or baking. Sourced from local orchards."
+  },
+  {
+    "id": "2",
+    "name": "Organic Bananas",
+    "price": 1.99,
+    "imageUrl": "https://via.placeholder.com/150/FFFF00/000000?Text=Bananas",
+    "description": "A bunch of ripe, organic bananas, rich in potassium and great for energy."
+  },
+  {
+    "id": "3",
+    "name": "Whole Milk",
+    "price": 3.49,
+    "imageUrl": "https://via.placeholder.com/150/0000FF/FFFFFF?Text=Milk",
+    "description": "Fresh whole milk, pasteurized and homogenized. A good source of calcium and vitamin D."
+  },
+  {
+    "id": "4",
+    "name": "Eggs (Dozen)",
+    "price": 2.50,
+    "imageUrl": "https://via.placeholder.com/150/FFFFE0/000000?Text=Eggs",
+    "description": "A dozen large, farm-fresh eggs. Perfect for breakfast or baking."
+  }
+]
